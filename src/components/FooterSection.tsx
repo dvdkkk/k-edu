@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { COMPANY_INFO } from '../data/bootcampData';
-import { Phone } from 'lucide-react';
 import { KLogoIcon } from './KLogoIcon';
 import { PrivacyModal } from './PrivacyModal';
 import { TermsModal } from './TermsModal';
@@ -29,13 +28,6 @@ export const FooterSection: React.FC = () => {
             <p className="text-gray-400 leading-relaxed mb-6 max-w-md">
               고용노동부 지정 우수직업훈련기관 한국정보교육원. 실무 프로젝트를 결합한 국내 최고 수준의 IT 커리어 과정을 제공합니다.
             </p>
-
-            <div className="flex items-center gap-3 text-white font-black text-lg">
-              <Phone className="w-5 h-5 text-[#c5a47e]" />
-              <a href={`tel:${COMPANY_INFO.phone}`} className="hover:text-[#c5a47e] transition-colors">
-                {COMPANY_INFO.phone}
-              </a>
-            </div>
           </div>
 
           {/* Company Details Grid */}

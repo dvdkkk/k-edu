@@ -1,5 +1,5 @@
 import React from 'react';
-import { Sparkles, Phone, ArrowRight, Zap, Calculator } from 'lucide-react';
+import { Sparkles, ArrowRight, Zap, Calculator } from 'lucide-react';
 
 interface StickyBottomBarProps {
   onOpenApplication: () => void;
@@ -28,22 +28,13 @@ export const StickyBottomBar: React.FC<StickyBottomBarProps> = ({
           <span className="hidden md:inline-block text-gray-300 font-semibold">
             <strong className="inline-flex items-center gap-1.5 text-[#f7e7ce] font-extrabold bg-gradient-to-r from-[#ffe8c6] via-[#c5a47e] to-[#ffe8c6] bg-clip-text text-transparent animate-pulse drop-shadow-[0_0_10px_rgba(197,164,126,0.8)]">
               <Sparkles className="w-3.5 h-3.5 text-yellow-400 animate-bounce shrink-0" />
-              국취제 연계시 매월 최대 80만원씩 지원
+              국취제 연계시 매월 30 ~ 80만원 지원
             </strong>
           </span>
         </div>
 
         {/* Action Buttons */}
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-          <a
-            href="tel:1661-9573"
-            className="p-2 sm:px-3 sm:py-2 rounded-xl bg-[#151720] text-gray-300 hover:text-white border border-[#c5a47e]/30 text-xs font-semibold flex items-center gap-1 shadow-md active:scale-95 transition-all"
-            title="전화상담 1661-9573"
-          >
-            <Phone className="w-4 h-4 text-[#c5a47e]" />
-            <span className="hidden sm:inline">1661-9573</span>
-          </a>
-
           <button
             onClick={onOpenApplication}
             className="px-3.5 sm:px-5 py-2.5 rounded-xl bg-gradient-to-r from-yellow-400 to-amber-400 hover:from-yellow-300 hover:to-amber-300 text-black font-black text-xs sm:text-sm tracking-tight shadow-lg shadow-yellow-500/40 flex items-center gap-1 sm:gap-1.5 active:scale-95 transition-all whitespace-nowrap animate-pulse hover:animate-none border border-yellow-300"

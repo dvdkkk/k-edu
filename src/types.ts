@@ -86,7 +86,7 @@ export interface CompanyInfo {
   privacyOfficer: string;
   operationsManager: string;
   address: string;
-  phone: string;
+  phone?: string;
   copyright: string;
 }
 
